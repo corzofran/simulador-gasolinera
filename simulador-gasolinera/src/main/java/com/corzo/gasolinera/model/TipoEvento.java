@@ -1,0 +1,27 @@
+package com.corzo.gasolinera.model;
+
+/** Eventos que el modelo notifica a sus observadores. */
+public enum TipoEvento {
+    SIMULACION_INICIADA,
+    SIMULACION_PAUSADA,
+    SIMULACION_REANUDADA,
+    SIMULACION_DETENIDA,
+    SIMULACION_FINALIZADA,
+
+    CLIENTE_LLEGA,
+    CLIENTE_EN_FILA,
+    CLIENTE_ABANDONA,
+    CLIENTE_SALE,
+
+    DESPACHADOR_DUERME,
+    DESPACHADOR_TOMA_CLIENTE,
+    BOMBA_OCUPADA,
+    SERVICIO_TERMINADO,
+
+    BARRA_LLENA,
+    TICKET_DEPOSITADO,
+
+    CAJERO_ESPERA,
+    TICKET_TOMADO,
+    COBRO_TERMINADO
+}

@@ -1,0 +1,2 @@
+vista-previa-*.png: imagenes de referencia generadas con el mismo codigo de la vista (config. por defecto).
+Reemplazalas / agrega tus propias capturas de la aplicacion corriendo (config. A y B) para el informe.
